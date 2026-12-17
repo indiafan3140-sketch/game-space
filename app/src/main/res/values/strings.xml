@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Game Space</string>
+    <string name="overlay_channel_name">Game Space Floating HUD</string>
+    <string name="overlay_channel_desc">Keeps the floating in-game sidebar and tactical crosshair active during gameplay</string>
+    <string name="overlay_notification_title">Game Space Active</string>
+    <string name="overlay_notification_text">Floating sidebar and touch tuner ready</string>
+</resources>

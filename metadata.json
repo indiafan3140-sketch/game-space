@@ -1,0 +1,6 @@
+{
+  "name": "Game Space",
+  "description": "Pro gaming hub and Free Fire sensitivity, touch response, performance, and floating HUD customization suite for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
